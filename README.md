@@ -1,6 +1,6 @@
 # Lucas Duarte Braz de Oliveira 
 # 🙋‍♂️Sobre mim
-    👨‍💻 Estou em busca da primeira oportunidade na área
+    👨‍💻 Estou em busca da primeira oportunidade na área com foco em Java
     👨‍🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas
     👨‍🎓 Técnico em Informática 
     👨‍🏫 Cursando Bacharel em Ciência da computação na UFPE
